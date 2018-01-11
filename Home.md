@@ -27,3 +27,11 @@ Position
 
 아이템 - 사정거리
 
+
+Serializable의 사용
+
+Repository interface
+save / load
+
+FileRepository, MySqlRepository, ApiRepository
+
