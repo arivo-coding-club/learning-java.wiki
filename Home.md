@@ -35,3 +35,17 @@ save / load
 
 FileRepository, MySqlRepository, ApiRepository
 
+
+타자 연습
+
+한글 Character 분석
+-> 초성 게임
+
+
+동시성, 병렬 프로그래밍
+-> 공유 자원에 대한 문제 확인하기
+-> thread의 락
+
+DynamicProxy
+
+Reflection
