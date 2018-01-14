@@ -211,6 +211,12 @@ class Coordinate {
 }
 ```
 
+## 2. Parsing2
+URL(Universal Resource Locator) - Wiki https://ko.wikipedia.org/wiki/URL  
+`scheme:[//[user:password@]host[:port]][/]path[?query][#fragment]`   
+Recursive  
+
+
 ## 2. 3x3 배열을 출력해보기
 - 작성 중 -
 
