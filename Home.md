@@ -5,7 +5,6 @@ Tic Tac Toe
 이기는 경우의 수 체크
 
 
-
 인터페이스 개념을 익히기 위한
 People
 
@@ -49,3 +48,22 @@ FileRepository, MySqlRepository, ApiRepository
 DynamicProxy
 
 Reflection
+
+클래스의 상속구조를 Concrete - Abstract로 정렬하기
+예외를 처리하는 또 다른 방법. uncaughtException
+위 둘을 조합해 상위 레벨에서 exception handling하기
+
+날짜 처리하기
+java 8의 time 패키지 다루기
+java.util.Date, java.util.Calendar
+
+annotation
+
+generic
+bound
+
+병렬 프로그래밍
+Thread, Runnable
+Future, Callable
+Executor
+ForkJoin
